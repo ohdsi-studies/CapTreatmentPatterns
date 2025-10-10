@@ -29,7 +29,7 @@ How to run
 ==========
 1. Follow [these instructions](https://ohdsi.github.io/Hades/rSetup.html) for setting up your R environment, including RTools and Java.
 
-2. Open your study package in RStudio. Use the following code to install all the dependencies:
+2. Download this repository. Open the study package in RStudio (CapTreatmentPatterns.Rproj). Use the following code to install all the dependencies:
 
 	```r
 	install.packages("renv")
